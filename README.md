@@ -40,11 +40,13 @@ El 75% de las compañías tiene menos de 2,106 viajes, pero la máxima es 19,558
 - `queries_zuber.sql` - Queries SQL principales
 
 ## Visualizaciones
+Top 10 Barrios:
+<img width="1888" height="1122" alt="image" src="https://github.com/user-attachments/assets/71f44b81-1a55-4de8-b37a-71426785e08c" />
+
 Condición climática vs duración del viaje:
-<img width="1101" height="376" alt="image" src="https://github.com/user-attachments/assets/773a690e-fcf2-4b25-b7a6-ef9fdaf15b5d" />
+<img width="2620" height="888" alt="image" src="https://github.com/user-attachments/assets/e3e4c305-cdce-410b-9309-e0757a5176b8" />
+
 
 Compañías con mayor demanda de viajes:
-<img width="657" height="380" alt="image" src="https://github.com/user-attachments/assets/30e5ce5c-5b89-4366-8d09-d26d3dae317d" />
-<img width="483" height="216" alt="image" src="https://github.com/user-attachments/assets/8883fffb-6dd5-4ed7-a796-d145622e1c02" />
-
+<img width="1898" height="1218" alt="image" src="https://github.com/user-attachments/assets/ac99e4af-4405-4ca2-a86f-2806f4528e3c" />
 
